@@ -51,4 +51,4 @@ SHA256 hashes for the submission files. Format checks do not establish answer ac
 ## AI use
 
 This submission was developed with AI assistance.
-See [Synthetic prompt examples](prompt_examples.md).
+See [Prompt history](prompts.md) for the available assessment-related user messages.
