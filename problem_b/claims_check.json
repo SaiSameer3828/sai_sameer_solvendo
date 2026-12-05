@@ -1,0 +1,5 @@
+{
+  "expected_correct": 29,
+  "expected_brier": 0.077327,
+  "how_you_measured": "These are subjective expectations, not measured accuracy: no answer key was supplied. Each claim was assessed as of 2026-12-04 using official records or treaty texts; confidence reflects source directness, temporal fit, ambiguity and limits of the search. Private or unpublished claims receive an unverifiable verdict where no decisive public primary record was located. Summing verdict confidences gives 28.70 expected correct, rounded to the integer shown. Assuming those confidences are calibrated, the expected unnormalised three-class Brier score is the mean of 1-[c^2+2*((1-c)/2)^2]. This expectation may differ from the hidden-key score and is not an empirical calibration result."
+}

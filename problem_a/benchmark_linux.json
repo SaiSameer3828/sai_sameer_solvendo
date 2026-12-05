@@ -1,0 +1,13 @@
+{
+  "one_core_affinity": true,
+  "a_records": 50000,
+  "b_records": 50000,
+  "candidate_pairs_scored": 1036434,
+  "matches": 31183,
+  "seconds": {
+    "load": 7.086566439999999,
+    "index": 0.2827336140000014,
+    "retrieve_score_write": 64.899439522,
+    "total": 72.268739576
+  }
+}

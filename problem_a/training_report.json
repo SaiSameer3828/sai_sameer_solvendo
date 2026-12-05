@@ -1,0 +1,16 @@
+{
+  "development_a_records": 1738,
+  "development_true_pairs": 1147,
+  "candidate_recall": 0.9546643417611159,
+  "selected_threshold": 0.2407499289412324,
+  "development_metrics": {
+    "true_positives": 1054,
+    "false_positives": 33,
+    "false_negatives": 93,
+    "precision": 0.9696412143514259,
+    "recall": 0.918918918918919,
+    "f1": 0.9435989256938228
+  },
+  "seconds": 12.338453700009268,
+  "note": "Development scores include tuning optimism. Validation is evaluated separately after freezing model."
+}
