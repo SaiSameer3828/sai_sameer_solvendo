@@ -26,7 +26,7 @@ MONTHS = {m.lower(): i for i, m in enumerate(calendar.month_abbr) if m}
 def clean(value):
     value = ''.join(c for c in unicodedata.normalize('NFKD', value.casefold())
                     if not unicodedata.combining(c))
-    # Join dotted initialisms: G.M.B.H. -> gmbh, B.V. -> bv.
+
     value = re.sub(r'\b[a-z](?:\.[a-z])+\.?', lambda m: m[0].replace('.', ''), value)
     return ' '.join(re.sub(r'[^a-z0-9]+', ' ', value.replace('&', ' and ')).split())
 
@@ -140,7 +140,7 @@ class CandidateIndex:
                     weight = 0.45 * math.log1p(len(self.records) / len(hits))
                     for i in hits:
                         scores[i] += weight
-        # Independent route for missing or heavily corrupted names.
+
         key = (row['city'], row['incorporated']['year'])
         hits = self.locations.get(key, ())
         if len(hits) <= 200:

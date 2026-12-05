@@ -34,7 +34,7 @@ def metrics(tp, predicted, actual):
 
 
 def fit(examples, epochs=24):
-    # Small deterministic logistic model; all features are in [0,1].
+
     weights = [0.0] * len(FEATURE_NAMES)
     weights[0] = -4.0
     rng = random.Random(20261205)

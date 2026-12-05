@@ -54,3 +54,6 @@ SHA256 hashes for the submission files. Format checks do not establish answer ac
 replies, including revisions and abandoned experiments. Tool outputs and internal
 reasoning are omitted; the export cutoff is stated in the file. This submission
 was developed with AI assistance, as encouraged by the assessment.
+
+[Reconstructed prompt examples](reconstructed_prompts.md) provides 30 retrospective
+examples in simple English. These are labelled examples, not the actual prompt history.

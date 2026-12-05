@@ -10,7 +10,7 @@ of **4 December 2026**. Research was performed on **5 December 2026**.
 - `answers.json`: submission answers.
 - `claims_check.json`: expected correct count and expected Brier score.
 - `research_notes.md`: source selection, search limitations and ambiguous cases.
-- `check_format.py`: unchanged supplied checker.
+- `check_format.py`: supplied checker with comments removed; checking logic unchanged.
 - `calculate_expectations.py`: reproducible subjective score calculation.
 
 From this directory:

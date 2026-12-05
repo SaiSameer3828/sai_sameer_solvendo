@@ -42,7 +42,7 @@ def main():
               'expected_recall': round(result['recall'], 6),
               'expected_f1': round(result['f1'], 6),
               'how_you_measured': 'Deterministic split by A record ID: SHA256 of solvendo-a-v1: followed by the ID, first eight hex digits modulo ten; values below seven form development, the remainder validation. Logistic coefficients and the F1-maximizing threshold were fitted only on development candidates and labels. These estimates are pair-level precision, recall and F1 on the 762 validation A records, including unmatched records and all their known matches; predictions outside labeled A IDs were excluded. Earlier preprocessing and retrieval design inspected the full sample, so this is not a fully untouched holdout. Sample size and unseen-data differences limit these estimates; they are not guaranteed hidden-test scores.'}
-    # Keep the narrative correct if a different sample is used.
+
     claims['how_you_measured'] = claims['how_you_measured'].replace('762 validation', str(len(validation)) + ' validation')
     out = Path(args.output_dir)
     out.mkdir(parents=True, exist_ok=True)

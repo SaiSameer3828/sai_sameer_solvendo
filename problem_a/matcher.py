@@ -65,7 +65,7 @@ class MatchingIndex(CandidateIndex):
                 self.days[day].append(i)
 
     def retrieve(self, row, limit):
-        # Auxiliary exact-field routes survive the name shortlist cap.
+
         selected = set(super().retrieve(row, limit))
         for hits in (self.cores.get(row['core'], ()), self.addresses.get(row['address_line'], ())):
             if len(hits) <= 100:
@@ -104,7 +104,7 @@ def features(a, b, include_fuzzy=True):
     lengths = min(la, lb) / max(la, lb) if la and lb else 0.0
     country = agreement(a['jurisdiction'], b['jurisdiction'])
     ca, cb = a['city'], b['city']
-    # Permit a three-character abbreviation only with compatible jurisdictions.
+
     city_equal = bool(ca and cb) and (ca == cb or (not country[1] and
                  ((len(ca) == 3 and cb.startswith(ca)) or (len(cb) == 3 and ca.startswith(cb)))))
     city = (int(city_equal), int(bool(ca and cb) and not city_equal))
@@ -137,8 +137,8 @@ class Decision:
     def accepts(self, a, b):
         values = features(a, b, include_fuzzy=False)
         base = sum(x*w for x, w in zip(values, self.weights))
-        # Both omitted similarities are in [0,1]. A small tolerance sends boundary
-        # cases through the original full computation rather than shortcutting.
+
+
         if base + self.upper < self.cutoff - 1e-10:
             return False
         if base + self.lower > self.cutoff + 1e-10:
@@ -147,8 +147,8 @@ class Decision:
         if wa and wb:
             values[5] = similarity(wa[0], wb[0])
             values[7] = similarity(wa[-1], wb[-1])
-        # Preserve the exact probability-space comparison at a learned threshold;
-        # converting it to log-odds can shift a tie by a floating-point rounding bit.
+
+
         return probability(values, self.weights) >= self.threshold
 
 

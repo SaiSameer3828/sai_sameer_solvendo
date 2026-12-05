@@ -15,7 +15,7 @@ def main():
     hashes = {p.relative_to(root).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest() for p in files}
     manifest = {'sha256': hashes, 'scope': 'Both final assessment problems; excludes Git metadata and caches.'}
     (root/'MANIFEST.json').write_text(json.dumps(manifest, indent=2)+'\n', encoding='utf-8')
-    # Refresh the older standalone A manifest after documentation-only integration.
+
     a_hashes = {name.removeprefix('problem_a/'): digest for name,digest in hashes.items() if name.startswith('problem_a/')}
     (root/'problem_a/MANIFEST.json').write_text(json.dumps({'sha256':a_hashes}, indent=2)+'\n', encoding='utf-8')
     files.extend([root/'MANIFEST.json',root/'problem_a/MANIFEST.json'])

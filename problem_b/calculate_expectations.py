@@ -12,7 +12,7 @@ def main():
     assert all(isinstance(c, (int, float)) and not isinstance(c, bool)
                and math.isfinite(c) and 0.34 <= c <= 1 for c in confidences)
     expected_count = sum(confidences)
-    # Under our stated probability vector (c,(1-c)/2,(1-c)/2), E[Brier]=1-sum(p^2).
+
     expected_brier = sum(1-c*c-2*((1-c)/2)**2 for c in confidences)/len(confidences)
     result = {
         'expected_correct': round(expected_count),
