@@ -1,6 +1,6 @@
 {
   "sha256": {
-    "README.md": "420bf1c720c99669c07159b01a6a9e45d77064f60b90bbfeddde8bc521f41fbb",
+    "README.md": "d464d150e8e6804426e32be466a82519373313e2045dc13eeeaa6bb8c54aa2c7",
     "SETUP.md": "f6dfa5b81cd7da466c5ef3b6ef8a5a56b54d86e7ae412ed9556482c6aba64d14",
     "benchmark_linux.json": "c3e35c1d00106d6d7ac4934e7ec1db3af4702ff47d36191dde61794890ce1349",
     "benchmark_linux_time.txt": "9eca43b4ed79eac2b83bcd3e6a265c2b0d374b4c4dade3827eb081381983b6b8",
@@ -13,7 +13,6 @@
     "model.json": "e4c1ae57fd4517bd7ac387793d0b323dd59fafbbf60c56b6807363c810ad0029",
     "package_submission.py": "bd479da98575e316cef3b58aa459254038819e3dfc32599d9ae026bc94b8e2c7",
     "prepare.py": "b998f0d62b4b8d951761a18cef3c1790388502e4ee3f1edca1baf3436f35a249",
-    "prompt_history.md": "1a9da76157be97e6806b054412b78b6f740d0b289c6a2d3d2dfc0b29783ecd0c",
     "register_a.csv": "c77214b2acfd60ed5206fb234c024dfb4d26a2e9cc34b414b20ceff90a07b23d",
     "register_b.csv": "5548fbcef8b61d2db12a230554a4690ffd63175751577d9ed6480af2cd6ab7a4",
     "run.sh": "b5d625d12ea7543719c595aeffa04e00567a2aa6553cdbc9b37a4748302bf7ef",

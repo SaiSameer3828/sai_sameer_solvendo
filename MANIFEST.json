@@ -2,9 +2,9 @@
   "sha256": {
     ".gitattributes": "22a41ccfbc9c7968353d17f4164519fd6915918d2be3891c5f95d4e70d07ae57",
     ".gitignore": "9e3185816758913ffb3b3e26a78acf07bf2bc1d9d1aba0c04bf00dd0eb63102c",
-    "README.md": "1a64f803d392869148f6ed1331a6a7d080480a6599d039905fccba2480b35170",
+    "README.md": "240810c6d87f1dce24ca7338cd756b45c5df2038c768b7be6ed0c95df4fdf469",
     "build_zip.py": "1ca0ed32a4c440201854fc3cf4d5a87bc292d34e37f42a8062d512f00d957302",
-    "problem_a/README.md": "420bf1c720c99669c07159b01a6a9e45d77064f60b90bbfeddde8bc521f41fbb",
+    "problem_a/README.md": "d464d150e8e6804426e32be466a82519373313e2045dc13eeeaa6bb8c54aa2c7",
     "problem_a/SETUP.md": "f6dfa5b81cd7da466c5ef3b6ef8a5a56b54d86e7ae412ed9556482c6aba64d14",
     "problem_a/benchmark_linux.json": "c3e35c1d00106d6d7ac4934e7ec1db3af4702ff47d36191dde61794890ce1349",
     "problem_a/benchmark_linux_time.txt": "9eca43b4ed79eac2b83bcd3e6a265c2b0d374b4c4dade3827eb081381983b6b8",
@@ -17,7 +17,6 @@
     "problem_a/model.json": "e4c1ae57fd4517bd7ac387793d0b323dd59fafbbf60c56b6807363c810ad0029",
     "problem_a/package_submission.py": "bd479da98575e316cef3b58aa459254038819e3dfc32599d9ae026bc94b8e2c7",
     "problem_a/prepare.py": "b998f0d62b4b8d951761a18cef3c1790388502e4ee3f1edca1baf3436f35a249",
-    "problem_a/prompt_history.md": "1a9da76157be97e6806b054412b78b6f740d0b289c6a2d3d2dfc0b29783ecd0c",
     "problem_a/register_a.csv": "c77214b2acfd60ed5206fb234c024dfb4d26a2e9cc34b414b20ceff90a07b23d",
     "problem_a/register_b.csv": "5548fbcef8b61d2db12a230554a4690ffd63175751577d9ed6480af2cd6ab7a4",
     "problem_a/run.sh": "b5d625d12ea7543719c595aeffa04e00567a2aa6553cdbc9b37a4748302bf7ef",
@@ -33,8 +32,7 @@
     "problem_b/claims.json": "18f316a9ab502668cb309fb9db27d2b9016315186e7dea78bf3c2bd9aaa5b350",
     "problem_b/claims_check.json": "a09d3822bbc69b7cb00c163237a7f3bb2d334cb78c04f143642d14997eb1834b",
     "problem_b/research_notes.md": "b635651cabb1cc16fc05a9b3f3753f2891e715bee42273c59bf8e0c9a133e4b8",
-    "prompt_history.md": "193b309dab70be6bfab49486671e0e9a6fa8466a62b418172e09076bb099251e",
-    "reconstructed_prompts.md": "3a6b88f01902409b7effcf72e09365825c9664e1b0ca48d0499bf221cd22632f",
+    "reconstructed_prompts.md": "ff57e9b983fabd75f2befaf34401647b4d36fdd561be6fb4af3ad20aa9d50f58",
     "validate_submission.py": "6778e78936fc2c0a678e058c1d01fb670201de992b723db3e834f327b098b361"
   },
   "scope": "Both final assessment problems; excludes Git metadata and caches."
