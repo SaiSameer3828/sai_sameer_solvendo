@@ -2,9 +2,9 @@
   "sha256": {
     ".gitattributes": "22a41ccfbc9c7968353d17f4164519fd6915918d2be3891c5f95d4e70d07ae57",
     ".gitignore": "9e3185816758913ffb3b3e26a78acf07bf2bc1d9d1aba0c04bf00dd0eb63102c",
-    "README.md": "1570cb1ec8c9248be388d2430f9666e2b6574ec979a68dee6dfc2d951fcce310",
+    "README.md": "04c7f64c4ef7bb95c2a8fc5c435e99901b393ed5665742aae0308004542a4e6d",
     "build_zip.py": "1ca0ed32a4c440201854fc3cf4d5a87bc292d34e37f42a8062d512f00d957302",
-    "problem_a/README.md": "9ac36c420d4a8ad6ac54fd8d943e9229de67bb75b129cd7882c0eb861d0b525a",
+    "problem_a/README.md": "a546c28075f2364465c4335d4bf09148ab2ba970466330e17924d9146fa017ab",
     "problem_a/SETUP.md": "f6dfa5b81cd7da466c5ef3b6ef8a5a56b54d86e7ae412ed9556482c6aba64d14",
     "problem_a/benchmark_linux.json": "c3e35c1d00106d6d7ac4934e7ec1db3af4702ff47d36191dde61794890ce1349",
     "problem_a/benchmark_linux_time.txt": "9eca43b4ed79eac2b83bcd3e6a265c2b0d374b4c4dade3827eb081381983b6b8",
@@ -32,7 +32,7 @@
     "problem_b/claims.json": "18f316a9ab502668cb309fb9db27d2b9016315186e7dea78bf3c2bd9aaa5b350",
     "problem_b/claims_check.json": "a09d3822bbc69b7cb00c163237a7f3bb2d334cb78c04f143642d14997eb1834b",
     "problem_b/research_notes.md": "b635651cabb1cc16fc05a9b3f3753f2891e715bee42273c59bf8e0c9a133e4b8",
-    "reconstructed_prompts.md": "3a9a390a6edd3c448ee8c8d03fdcb1e6fb1ae013fd0ad76216ace0eb8d02b096",
+    "prompt_examples.md": "6eb6601061d95afefa9177aa1c65da2d5f98cf2fb3ee01b0614d715392c8848a",
     "validate_submission.py": "6778e78936fc2c0a678e058c1d01fb670201de992b723db3e834f327b098b361"
   },
   "scope": "Both final assessment problems; excludes Git metadata and caches."

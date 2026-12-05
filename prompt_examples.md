@@ -1,4 +1,4 @@
-# Reconstructed prompts
+# Synthetic prompt examples
 
 1. go through this folder and pdf. explain problem a in simple words and tell me what i need to build and submit. dont start problem b now
 2. can we use vector embeddings to find the same companies? will that work without internet and within 90 seconds on one cpu core?
@@ -12,7 +12,7 @@
 10. now start problem b. read all 30 claims and check each one using official sources. check what was true on the date given in the file
 11. be careful with similar terms like signed and ratified. if you cannot verify a claim from public sources, explain what is missing instead of guessing
 12. give each answer a verdict, confidence, source and short reason. keep the confidence honest and create the files in their required format
-13. put both final problems in separate folders in my github repo. include these reconstructed prompts, check all the required files and make one zip so i can submit both
+13. put both final problems in separate folders in my github repo. include these synthetic prompt examples, check all the required files and make one zip so i can submit both
 14. check what each column means before using it. can we use registry_ref to match companies or is it different in both files?
 15. some dates only have a year and some dates can be read in two ways. handle that without assuming the wrong date
 16. if the company name is missing, can the city, address and date help us find possible matches?
