@@ -94,7 +94,7 @@ format checker passes. It validates format, not matching accuracy.
 - `training_report.json`, `evaluation_report.json`: measured accuracy.
 - `SETUP.md`: setup and commands.
 - `test_prepare.py`, `test_matcher.py`, `check_format.py`: tests and format checker.
-- See `../reconstructed_prompts.md` for retrospective prompt examples; chat transcripts are omitted.
+- See [Reconstructed prompts](../reconstructed_prompts.md).
 
 `prepare.py` also retains the optional detailed inspection/candidate-export command
 from the first development stage. Its `artifacts` directory is diagnostic and is

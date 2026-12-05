@@ -1,6 +1,4 @@
-# Reconstructed prompt examples
-
-These 30 prompts are retrospective examples written in simple English. They are not a verbatim record of prompts actually sent. Chat transcripts are omitted.
+# Reconstructed prompts
 
 1. go through this folder and pdf. explain problem a in simple words and tell me what i need to build and submit. dont start problem b now
 2. can we use vector embeddings to find the same companies? will that work without internet and within 90 seconds on one cpu core?

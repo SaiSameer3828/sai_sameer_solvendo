@@ -51,5 +51,4 @@ SHA256 hashes for the submission files. Format checks do not establish answer ac
 ## AI use
 
 This submission was developed with AI assistance.
-[Reconstructed prompts](reconstructed_prompts.md) contains 30 retrospective prompts
-in simple English, not a verbatim conversation record. Chat transcripts are omitted.
+See [Reconstructed prompts](reconstructed_prompts.md).
